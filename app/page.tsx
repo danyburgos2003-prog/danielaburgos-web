@@ -100,6 +100,8 @@ export default function Home() {
               <a
                 className="projectArrow"
                 href="https://daniela-golf-portfolio.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
                 aria-label="Open Golf Portfolio"
               >
                 ↗
@@ -121,7 +123,12 @@ export default function Home() {
               one clear and intentional space.
             </p>
 
-            <a href="#" className="projectLink">
+            <a
+              href="https://daniela-golf-portfolio.vercel.app/"
+              className="projectLink"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               View Project <span>↗</span>
             </a>
           </article>
@@ -142,6 +149,8 @@ export default function Home() {
               <a
                 className="projectArrow"
                 href="https://danielaburgos.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
                 aria-label="Open Professional Portfolio"
               >
                 ↗
@@ -163,7 +172,12 @@ export default function Home() {
               and visual than a traditional resume.
             </p>
 
-            <a href="#" className="projectLink">
+            <a
+              href="https://danielaburgos.vercel.app/"
+              className="projectLink"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               View Project <span>↗</span>
             </a>
           </article>
@@ -209,7 +223,7 @@ export default function Home() {
         </div>
       </section>
 
-            {/* PROCESS */}
+      {/* PROCESS */}
       <section className="processSection" id="process">
         <div className="processHeader">
           <p className="sectionLabel">MY APPROACH</p>
@@ -352,7 +366,10 @@ export default function Home() {
               Start a Project <span>↗</span>
             </a>
 
-            <a className="contactEmail" href="mailto:dany.burgos2003@gmail.com">
+            <a
+              className="contactEmail"
+              href="mailto:dany.burgos2003@gmail.com"
+            >
               Email Me <span>↗</span>
             </a>
           </div>
