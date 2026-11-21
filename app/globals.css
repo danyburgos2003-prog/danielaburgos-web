@@ -324,6 +324,15 @@ a {
   gap: 24px;
 }
 
+/* FEATURED CLIENT PROJECT */
+
+.projectCardFeatured {
+  grid-column: 1 / -1;
+  width: 100%;
+  max-width: 900px;
+  justify-self: center;
+}
+
 .projectCard {
   padding: 24px;
 
@@ -897,6 +906,11 @@ a {
 
   .projectsGrid {
     grid-template-columns: 1fr;
+  }
+
+  .projectCardFeatured {
+    grid-column: auto;
+    max-width: none;
   }
 
   .servicesSection {

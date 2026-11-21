@@ -72,8 +72,8 @@ export default function Home() {
             <p className="sectionLabel">SELECTED WORK</p>
 
             <h2>
-              Two different goals.
-              <span>Two unique experiences.</span>
+              Three different visions.
+              <span>Three unique experiences.</span>
             </h2>
           </div>
 
@@ -181,6 +181,56 @@ export default function Home() {
               View Project <span>↗</span>
             </a>
           </article>
+
+          <article className="projectCard projectCardFeatured">
+          <div className="projectHeading">
+            <span className="projectNumber">03</span>
+
+            <div className="projectTitleWrap">
+              <h3>EntreManos</h3>
+              <p>
+                CLIENT PROJECT
+                <br />
+                CREATIVE STUDIO WEBSITE
+              </p>
+            </div>
+
+            <a
+              className="projectArrow"
+              href="https://www.entre-manos.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open EntreManos website"
+            >
+              ↗
+            </a>
+          </div>
+
+          <div className="projectImage">
+            <Image
+              src="/images/entremanos.jpg"
+              alt="EntreManos creative studio website displayed on a desktop computer"
+              fill
+              className="projectPhoto"
+            />
+          </div>
+
+          <p className="projectDescription">
+            A custom website designed and developed for a creative studio in
+            Mexico City, bringing together its identity, workshops and
+            experiences in a warm, inviting and intuitive digital space.
+          </p>
+
+          <a
+            href="https://www.entre-manos.com/"
+            className="projectLink"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            View Project <span>↗</span>
+          </a>
+        </article>
+
         </div>
       </section>
 
